@@ -118,6 +118,8 @@ Input Prompts uses the [Lexend](https://fonts.google.com/specimen/Lexend) font f
 Wider fonts, **Exa**, **Tera**, **Mega**, and all the way up to **Zetta** are used for extra emphasis and are common for named buttons, triggers, bumpers, etc.
 
 ### Colors
+Starting in v2.0, colors have been streamlined to 4 basic shades for monochrome prompts.
+
 
 ### Optical width and alignment
 Certain shapes, such as arrows and triangles, are positioned slightly off center for optical alignment. Circle shapes are slightly larger than squares to appear of equal size.
