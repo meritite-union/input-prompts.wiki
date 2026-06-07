@@ -7,7 +7,7 @@
 - Generic, blank button shapes (`generic`)
 
 Other platforms can be made by combining assets across platforms.
-## Known Issues
+## Known issues
 - Colors provided do not match their respective platforms.
 - Arrows are not consistently present in PS symbols.
 - Steam Deck prompts not yet available.
@@ -17,8 +17,9 @@ Other platforms can be made by combining assets across platforms.
 - **Control** - The analogous physical button, key, etc. being depicted. More than one control can be in a single prompt.
 - **Label** - The text or symbol depicted on a control shape to identify it.
 
-## File System & Nomenclature
-- For consistency, all files are arranged within a 7 subtype structure (6 folders + 1 filename).
+## File system and nomenclature
+This section describes technical description of all file and directory naming. Its purpose is to help developers find the prompts they are looking for.
+- For consistency, all files are arranged within a 7 subtype structure (6 directories + 1 filename).
 - These categories are arranged as follows:
    - `platform` - The target platform for a respective prompt set: `xbox`, `pc`, etc.
    - `theme` - The theme for prompts: `light` or `dark`. Note this is based on the background, not color of the prompts themselves.
@@ -104,3 +105,9 @@ When more subcategories of prompts are required than is available in the file st
 - `color` - Indicates the prompt is colored in contrast to standard monochrome.
 - `ring` - For `wii` platform, indicates home button is colored with a blue ring.
 - `text` - Indicates that a prompt label is written in text rather than with an abstract symbol.
+
+## Visual documentation
+This section describes visual technicalities in how the prompts were designed. It may be useful to developers looking to extend or customize Input Prompts to their individual project's needs.
+### Composition
+Input Prompts was created 100% in Figma. Prompts are formed through nested components - mainly labels within shapes. These are laid out on the `components` page on Figma. **Shapes** are the base layer and compose of the basic control's shape. They feature all of the single fill modes and light and dark themes. They have a default label to align boolean subtract cutouts and positioning, which is swapped with Swap Instance as needed. **Labels** are the text or symbols that overlay the shapes (controls), and only have light and dark variants (for optical width - see below). On each platform page, a shape is chosen with a label, with text values and sometimes colors manually adjusted. Therefore, when a change is made to an individual component, the change is reflected in all prompts that use that component.
+### Optical width and alignment
