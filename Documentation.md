@@ -1,3 +1,5 @@
+This is the complete documentation for the Meritite Union's Input Prompts.
+
 ## Supported platforms
 - PC, Mac, Linux using a mouse and keyboard (`pc`)
 - Xbox 360, Xbox One, Xbox Series (`xbox`)
@@ -109,5 +111,13 @@ When more subcategories of prompts are required than is available in the file st
 ## Visual documentation
 This section describes visual technicalities in how the prompts were designed. It may be useful to developers looking to extend or customize Input Prompts to their individual project's needs.
 ### Composition
-Input Prompts was created 100% in Figma. Prompts are formed through nested components - mainly labels within shapes. These are laid out on the `components` page on Figma. **Shapes** are the base layer and compose of the basic control's shape. They feature all of the single fill modes and light and dark themes. They have a default label to align boolean subtract cutouts and positioning, which is swapped with Swap Instance as needed. **Labels** are the text or symbols that overlay the shapes (controls), and only have light and dark variants (for optical width - see below). On each platform page, a shape is chosen with a label, with text values and sometimes colors manually adjusted. Therefore, when a change is made to an individual component, the change is reflected in all prompts that use that component.
+Input Prompts was created 100% in Figma with no AI. Prompts are formed through nested components in a 128x128 frame - mainly labels within shapes. These are laid out on the `components` page on Figma. **Shapes** are the base layer and compose of the basic control's shape. They feature all of the single fill modes and light and dark themes. They have a default label to align boolean subtract cutouts and positioning, which is swapped with Swap Instance as needed. **Labels** are the text or symbols that overlay the shapes (controls), and only have light and dark variants (for optical width - see below). On each platform page, a shape is chosen with a label, with text values and sometimes colors manually adjusted. Therefore, when a change is made to an individual component, the change is reflected in all prompts that use that component.
+### Fonts
+Input Prompts uses the [Lexend](https://fonts.google.com/specimen/Lexend) font family, including its wide variants. All text styles are listed within the Figma file. Font size is largely determined by spacing constraints.
+**Deca**—the standard width of Lexend—is the default, preferred for key labels, or when using words as 'words', although this decision is subjective.
+Wider fonts, **Exa**, **Tera**, **Mega**, and all the way up to **Zetta* are used for extra emphasis and are common for named buttons, triggers, bumpers, etc.
+
+### Colors
+
 ### Optical width and alignment
+Certain shapes, such as arrows and triangles, are positioned slightly off center for optical alignment. Circle shapes are slightly larger than squares to appear of equal size.
