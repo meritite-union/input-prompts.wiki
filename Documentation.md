@@ -35,7 +35,7 @@ Other platforms can be made by combining assets across platforms.
 - `layout` - *(Multiple fill mode)* Displays the press state of a set of buttons (typically four directional buttons). Behaves similarly to `dpad`.
 - `key` - *(Single fill mode)* A button on a keyboard. Behaves identically to `button`.
 - `mouse` - *(Single fill mode)* Depicts a mouse with a click state or action.
-### Categories and their meanings
+### Categories
 - `_` - Used to indicate no category, or in contrast to a variant category.
 - `stick_click` - A button subcategory to indicate pressing the analog stick.
 - `bumper` - The first row of side buttons on a standard controller, usually digital.
@@ -50,7 +50,7 @@ Other platforms can be made by combining assets across platforms.
 - `special` - Miscellaneous standard keys with special properties, such as `backspace`, `tab`, and `space`.
 - `legacy` - Legacy keys no longer in common use.
 
-### Subcategories and their meanings
+### Subcategories
 - `_` - Used to indicate no subcategory, or in contrast to a variant subcategory.
 - `color` - In controls that have a primary color, used in contrast to monochrome variants.
 - `arrow` - Featuring directional arrows.
