@@ -12,6 +12,11 @@ Other platforms can be made by combining assets across platforms.
 - Arrows are not consistently present in PS symbols.
 - Steam Deck prompts not yet available.
 
+## Definitions
+- **Prompt** - A complete, individual icon or symbol as an image or vector file.
+- **Control** - The analogous physical button, key, etc. being depicted. More than one control can be in a single prompt.
+- **Label** - The text or symbol depicted on a control shape to identify it.
+
 ## File System & Nomenclature
 - For consistency, all files are arranged within a 7 subtype structure (6 folders + 1 filename).
 - These categories are arranged as follows:
@@ -56,6 +61,8 @@ Other platforms can be made by combining assets across platforms.
 - `mac` - Keys that are specific to the macOS platform.
 - `linux` - Keys that are specific to Linux or other platforms.
 - `extra` - Additional variant keys with less usage to prevent cluttering in other subcategories. Includes keys from international locales.
+- `alt` - A group of alternate prompts grouped together.
+- `classic` - A group of alternate prompts grouped together for older versions of a platform.
 ### Fill modes
 #### Single fill mode
 These fill modes are indicated for prompts depicting a single control.
@@ -84,6 +91,15 @@ Filenames themselves are written as if they are themselves a final subcategory. 
 #### WASD
 Prompts with multiple controls have standard nomenclature to indicate which control(s) are 'selected'. Directions up, left, down, and right, are described using `w`, `a`, `s`, and `d` respectively. Multiple controls are named by combining these letters in WASD order. Blank prompts (with no controls 'selected') are named simply as `_`. Stick controls additionally have diagonal variants, which are prefixed with `dia` followed by their respective direction in WASD.
 
+<!-- Awful table for directional arrows WASD guide -->
 | `_.svg` | `wasd.svg` | `w.svg` | `wa.svg` | `diawa.svg` |
 | --- | --- | --- | --- | --- |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/_.png"><source media="(prefers-color-scheme: light)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/light/stick/_/_/solid/_.png"><img alt="stick icon with no directional arrows" src="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/wasd.png"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/wasd.png"><source media="(prefers-color-scheme: light)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/light/stick/_/_/solid/wasd.png"><img alt="stick icon with up, down, left, and right directional arrows " src="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/wasd.png"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/w.png"><source media="(prefers-color-scheme: light)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/light/stick/_/_/solid/w.png"><img alt="stick icon with an up directional arrow" src="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/w.png"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/wa.png"><source media="(prefers-color-scheme: light)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/light/stick/_/_/solid/wa.png"><img alt="stick icon with up and left directional arrows" src="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/wa.png"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/diawa.png"><source media="(prefers-color-scheme: light)" srcset="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/light/stick/_/_/solid/diawa.png"><img alt="stick icon with directional diagonal arrow pointing up and left" src="https://github.com/meritite-union/input-prompts/blob/main/github_assets/sample_fill_modes/dark/stick/_/_/solid/diawa.png"></picture>
+
+#### Suffixes
+When more subcategories of prompts are required than is available in the file structure, they are appended to the filename.
+- `alt` - A generic suffix indicating an alternate prompt. 
+- `button` - Indicates that the control is wrapped in a standard circular button. It is often used as an alternative to custom and complex control shapes. 
+- `color` - Indicates the prompt is colored in contrast to standard monochrome.
+- `ring` - For `wii` platform, indicates home button is colored with a blue ring.
+- `text` - Indicates that a prompt label is written in text rather than with an abstract symbol.
