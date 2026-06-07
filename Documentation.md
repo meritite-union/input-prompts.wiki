@@ -42,6 +42,7 @@ Other platforms can be made by combining assets across platforms.
 - `trigger` - The second row of side buttons on a standard controller, usually analog.
 - `primary` - The large, often characteristic buttons on a controller, such as ABXY or XO□∆.
 - `secondary` - Any `button` not belonging to another category.
+- `eight` - A D-pad prompt with lines to emphasize 8-directional movement.
 - `alphanum` - Standard layout keys A-Z and 0-9.
 - `function` - Function (fn) keys F1-F24.
 - `numpad` - Digits and calculator function keys on the number pad.
