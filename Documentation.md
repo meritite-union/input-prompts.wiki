@@ -115,7 +115,7 @@ Input Prompts was created 100% in Figma with no AI. Prompts are formed through n
 ### Fonts
 Input Prompts uses the [Lexend](https://fonts.google.com/specimen/Lexend) font family, including its wide variants. All text styles are listed within the Figma file. Font size is largely determined by spacing constraints.
 **Deca**—the standard width of Lexend—is the default, preferred for key labels, or when using words as 'words', although this decision is subjective.
-Wider fonts, **Exa**, **Tera**, **Mega**, and all the way up to **Zetta* are used for extra emphasis and are common for named buttons, triggers, bumpers, etc.
+Wider fonts, **Exa**, **Tera**, **Mega**, and all the way up to **Zetta** are used for extra emphasis and are common for named buttons, triggers, bumpers, etc.
 
 ### Colors
 
