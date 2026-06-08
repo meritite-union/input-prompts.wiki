@@ -13,6 +13,7 @@ Other platforms can be made by combining assets across platforms.
 - Colors provided do not match their respective platforms.
 - Arrows are not consistently present in PS symbols.
 - Steam Deck prompts not yet available.
+- Dark mode mouse prompts are not optically sized.
 
 ## Definitions
 - **Prompt** - A complete, individual icon or symbol as an image or vector file.
