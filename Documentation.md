@@ -62,9 +62,10 @@ This section describes technical description of all file and directory naming. I
 - `side` - Indicating side bumpers for `ns` platforms.
 - `l` and `r` - For `stick` controls to indicate which stick is referred to.
 - `common` - A subset of common keys often used in PC gaming. Prompts here are duplicated from other subcategories.
+- `letter` - Letter keys A-Z.
+- 'number` - Digit keys 0-9.
 - `windows` - Keys that are specific to the Windows platform.
 - `mac` - Keys that are specific to the macOS platform.
-- `linux` - Keys that are specific to Linux or other platforms.
 - `extra` - Additional variant keys with less usage to prevent cluttering in other subcategories. Includes keys from international locales.
 - `alt` - A group of alternate prompts grouped together.
 - `classic` - A group of alternate prompts grouped together for older versions of a platform.
