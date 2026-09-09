@@ -13,7 +13,7 @@ Other platforms can be made by combining assets across platforms.
 - Colors provided do not match their respective platforms.
 - Arrows are not consistently present in PS symbols.
 - Steam Deck prompts not yet available.
-- Dark mode mouse prompts are not optically sized.
+- Dark mode mouse prompts are not optically weighted.
 
 ## Definitions
 - **Prompt** - A complete, individual icon or symbol as an image or vector file.
@@ -66,9 +66,9 @@ This section describes technical description of all file and directory naming. I
 - 'number` - Digit keys 0-9.
 - `windows` - Keys that are specific to the Windows platform.
 - `mac` - Keys that are specific to the macOS platform.
-- `extra` - Additional variant keys with less usage to prevent cluttering in other subcategories. Includes keys from international locales.
+- `extra` - Additional variant keys with less usage to prevent cluttering in other subcategories. Includes keys from international locales. **Not included in present version**
 - `alt` - A group of alternate prompts grouped together.
-- `classic` - A group of alternate prompts grouped together for older versions of a platform.
+- `classic` - A group of alternate prompts grouped together for older versions of a platform. **Not included in present version**
 ### Fill modes
 #### Single fill mode
 These fill modes are indicated for prompts depicting a single control.
@@ -125,3 +125,17 @@ Starting in v2.0, colors have been streamlined to 4 basic shades for monochrome 
 
 ### Optical width and alignment
 Certain shapes, such as arrows and triangles, are positioned slightly off center for optical alignment. Circle shapes are slightly larger than squares to appear of equal size.
+
+## Customization
+Depending on your project's needs, or to make your own fork of the project, you may wish to make changes to Input Prompts. This process is relatively straightforward and depends on what kinds of changes you need. To make changes, you will need to make a copy of the [Figma file](https://www.figma.com/community/file/1354930683181049242/input-prompts) and re-export the prompts you need.
+### Project-wide changes
+#### Color and text styles
+To change colors, select the `Variables` tab, and change the colors to your needs. Note that this will affect the colors of every prompt across the project. To change colors for a single prompt, select it and unlink the color variable, then customize from there.
+To change text styling, fonts, spacing, etc., deselect any items on the page (so that the background canvas information appears), and edit styles on the right under `Text Styles`.
+#### Adjusting base shapes
+To adjust a base prompt component shape, navigate to the `components` tab and find the shape you'd like to edit. Make any changes to this base shape (corner radius, dimensions, etc.) and the changes will be reflected automatically all prompts that use that base shape.
+#### Adjusting prompt labels
+To adjust a prompt label's text, find an prompt featuring the label you'd like to edit and select it until you have reached text-edit mode. Use the multi-edit text to adjust as you see fit. This change may not be reflected universally, so pay attention to what has been selected and repeat the process with other prompts as you needed. In particular, `solid` and `border` fill modes may not edit with unfilled variants due to differences in where the text is layered within each frame.
+
+### Creating custom icons
+Due to the modular, component-based format 
